@@ -1,6 +1,6 @@
 # REPOSITORY: https://github.com/sbunkov/shadowrocket-configuration
 # URL: https://raw.githubusercontent.com/sbunkov/shadowrocket-configuration/refs/heads/main/rules/additional-rules-ru-proxy.list
-# UPDATED: 2026-10-30
+# UPDATED: 2026-11-18
 DOMAIN-KEYWORD,decathlon
 DOMAIN-KEYWORD,ikea
 DOMAIN-KEYWORD,muji
@@ -130,6 +130,7 @@ DOMAIN-SUFFIX,aws.com
 DOMAIN-SUFFIX,aysor.am
 DOMAIN-SUFFIX,azerioncircle.com
 DOMAIN-SUFFIX,b-cdn.net
+DOMAIN-SUFFIX,bambulab.com
 DOMAIN-SUFFIX,bandcamp.com
 DOMAIN-SUFFIX,bandsintown.com
 DOMAIN-SUFFIX,baskino.org
