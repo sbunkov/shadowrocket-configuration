@@ -1,6 +1,12 @@
 # REPOSITORY: https://github.com/sbunkov/shadowrocket-configuration
 # URL: https://raw.githubusercontent.com/sbunkov/shadowrocket-configuration/refs/heads/main/rules/additional-rules-ru-direct.list
-# UPDATED: 2026-11-06
+# UPDATED: 2026-11-23
+DOMAIN-SUFFIX,avito.com
+DOMAIN-SUFFIX,avito.net
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,avitocdn.net
+DOMAIN-SUFFIX,avitocdn.ru
 DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,eu.2gis.com
 DOMAIN-SUFFIX,ifconfig.me
