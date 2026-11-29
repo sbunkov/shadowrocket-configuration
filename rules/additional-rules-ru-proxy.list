@@ -1,6 +1,6 @@
 # REPOSITORY: https://github.com/sbunkov/shadowrocket-configuration
 # URL: https://raw.githubusercontent.com/sbunkov/shadowrocket-configuration/refs/heads/main/rules/additional-rules-ru-proxy.list
-# UPDATED: 2026-11-18
+# UPDATED: 2026-11-29
 DOMAIN-KEYWORD,decathlon
 DOMAIN-KEYWORD,ikea
 DOMAIN-KEYWORD,muji
@@ -49,7 +49,6 @@ DOMAIN-SUFFIX,airbuddy.app
 DOMAIN-SUFFIX,aircanada.com
 DOMAIN-SUFFIX,airjuan.com
 DOMAIN-SUFFIX,ajay.app
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,akamai.net
 DOMAIN-SUFFIX,akamaiedge.net
 DOMAIN-SUFFIX,akamaihd.net
