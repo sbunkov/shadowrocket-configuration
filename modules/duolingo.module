@@ -2,7 +2,7 @@
 #!desc=Duolingo
 
 [Script]
-prod.duolingo.response = type=http-response,pattern=^https?:\/\/.*\.duolingo\.(com|cn)\/.*(users|subscriptions|shop_items),requires-body=true,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Thuong404-lab/thuong404-shadowrocket/main/scripts/productivity/duolingo.response.js
+prod.duolingo.response = type=http-response,pattern=^https?:\/\/.*\.duolingo\.(com|cn)\/.*(users|subscriptions|shop_items),requires-body=true,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/sbunkov/shadowrocket-configuration/main/scripts/duolingo.response.js
 
 [MITM]
 hostname = %APPEND% *.duolingo.com, *.duolingo.cn
