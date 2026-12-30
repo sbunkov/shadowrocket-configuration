@@ -2,7 +2,7 @@
 #!desc=Spotify Premium
 #!homepage=https://github.com/libertydragonn/spotify-modules
 #!arguments=hide_podcast_recs:false
-#!arguments-desc=hide_podcast_recs: 是否隱藏首頁 Podcast 與影片推薦（true / false）
+#!arguments-desc=hide_podcast_recs: Hide podcast and video recommendations on the homepage (true/false)
 
 [Rule]
 AND,((PROTOCOL,QUIC),(DOMAIN-SUFFIX,spotify.com),(DOMAIN-KEYWORD,spclient)),REJECT
